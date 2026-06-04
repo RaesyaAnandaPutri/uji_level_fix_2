@@ -82,7 +82,7 @@ class _HomeScreenState extends State<HomeScreen> {
       width: 52,
       height: 52,
       fit: BoxFit.cover,
-      errorBuilder: (_, __, ___) => const Icon(
+      errorBuilder: (_, _, _) => const Icon(
         Icons.person_rounded,
         size: 26,
         color: Colors.purple,
@@ -518,7 +518,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         scrollDirection: Axis.horizontal,
                         physics: const BouncingScrollPhysics(),
                         itemCount: _pets.length,
-                        separatorBuilder: (_, __) =>
+                        separatorBuilder: (_, _) =>
                             const SizedBox(width: 16),
                         itemBuilder: (context, index) {
                           final currentPet = _pets[index];

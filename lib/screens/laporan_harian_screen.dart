@@ -118,7 +118,7 @@ class _LaporanHarianScreenState extends State<LaporanHarianScreen> {
                   const Padding(
                     padding: EdgeInsets.symmetric(horizontal: 24, vertical: 8),
                     child: Divider(
-                      color: Color(0xFFFFE2E8F0),
+                      color: Color(0xffffe2e8f0),
                       thickness: 1.5,
                     ),
                   ),
